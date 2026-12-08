@@ -1,0 +1,97 @@
+/* ===== ESTILOS GENERALES ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff; /* azul muy claro */
+    color: #333333;
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+    background-color: #2a9d8f; /* verde azulado (color médico) */
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+/* ===== MENÚ DE NAVEGACIÓN ===== */
+nav {
+    background-color: #264653; /* azul oscuro */
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 8px 12px;
+}
+
+/* Efecto hover en el menú (requisito) */
+nav a:hover {
+    background-color: #2a9d8f;
+    border-radius: 5px;
+}
+
+/* ===== SECCIONES ===== */
+section {
+    background-color: white;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #2a9d8f; /* línea de color para resaltar */
+}
+
+h2 {
+    color: #2a9d8f;
+}
+
+/* ===== BOTONES ===== */
+.boton {
+    display: inline-block;
+    background-color: #e76f51; /* naranja para que resalte */
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Efecto hover en los botones */
+.boton:hover {
+    background-color: #c4533a;
+}
+
+/* ===== FORMULARIO DE CONTACTO ===== */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* ===== PIE DE PÁGINA ===== */
+footer {
+    background-color: #264653;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
